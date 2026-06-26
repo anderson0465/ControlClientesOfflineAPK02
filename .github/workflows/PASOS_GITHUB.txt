@@ -1,0 +1,22 @@
+PASOS PARA GENERAR LA APK CON GITHUB
+
+1. En GitHub abre tu repositorio ControlClientesOfflineAPK.
+2. Sube todos estos archivos y carpetas en la raiz del repositorio.
+3. Verifica que exista este archivo:
+   .github/workflows/android.yml
+4. Haz clic en Commit changes.
+5. Entra en la pestana Actions.
+6. En el lado izquierdo selecciona Android CI - Generar APK.
+7. Presiona Run workflow.
+8. Selecciona branch main y presiona Run workflow.
+9. Espera hasta que termine en verde.
+10. Entra al resultado terminado.
+11. Baja hasta Artifacts.
+12. Descarga ControlClientesOfflineAPK.
+13. Descomprime el archivo descargado.
+14. Instala app-debug.apk en el celular.
+
+Si falla:
+- Entra al workflow rojo.
+- Abre el paso que fallo.
+- Copia el error y pegalo en ChatGPT para corregirlo.
